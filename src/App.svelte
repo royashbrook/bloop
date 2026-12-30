@@ -496,6 +496,7 @@
           </ul>
         {/key}
         <p class="ethos">{ETHOS}</p>
+        <button type="button" id="game-files" onclick={() => location.replace('/transfer.html')}>Save / load files</button>
         <p class="version">version {__APP_VERSION__}</p>
         <div class="row">
           <button onclick={checkUpdate}>check for update</button>
